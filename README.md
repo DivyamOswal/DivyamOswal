@@ -2,9 +2,7 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f242d,100:0d1117&height=210§ion=header&text=DIVYAM%20OSWAL&fontSize=46&fontColor=7aa2f7&fontAlignY=38&desc=BACKEND%20SYSTEMS%20%E2%80%A2%20CLOUD%20SECURITY%20%E2%80%A2%20FULL-STACK%20ENGINEERING&descSize=13&descAlignY=58&descColor=9ece6a&animation=fadeIn" alt="Divyam Oswal" />
 
-  <a href="https://github.com/DivyamOswal">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=800&color=BB9AF7¢er=true&vCenter=true&width=720&lines=%3E+Architecting+low-latency+APIs+%26+distributed+data+layers;%3E+B.Tech+in+Cloud+Technology+%26+Information+Security;%3E+Node.js+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+AWS" alt="Terminal Tagline" />
-  </a>
+[![Terminal Tagline](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=800&color=BB9AF7¢er=true&vCenter=true&width=720&v=2&lines=Architecting+low-latency+APIs+%26+distributed+data+layers;B.Tech+in+Cloud+Technology+%26+Information+Security;Node.js+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+AWS)](https://github.com/DivyamOswal)
 
   <br />
 
@@ -28,27 +26,27 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=1600&pause=400&color=7DCFFF&background=161B22&vCenter=true&multiline=true&repeat=false&width=430&height=205&lines=%24+whoami+%3A+divyam-oswal;%24+role+++%3A+Backend+Developer+Intern;%24+degree+%3A+B.Tech+Cloud+%26+InfoSec;%24+stack++%3A+TS+%7C+Node+%7C+Postgres+%7C+Redis;%24+infra++%3A+AWS+%7C+Docker+%7C+Linux;%24+status+%3A+ONLINE+%2F+READY_TO_SCALE" alt="System Spec" />
+    <td width="48%" valign="top">
+      <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=1600&pause=400&color=7DCFFF&background=161B22&vCenter=true&multiline=true&repeat=false&width=430&height=205&v=2&lines=%24+whoami+%3A+divyam-oswal;%24+role+++%3A+Backend+Developer+Intern;%24+degree+%3A+B.Tech+Cloud+%26+InfoSec;%24+stack++%3A+TS+%7C+Node+%7C+Postgres+%7C+Redis;%24+infra++%3A+AWS+%7C+Docker+%7C+Linux;%24+status+%3A+ONLINE+%2F+READY_TO_SCALE" alt="System Spec" />
     </td>
-    <td width="50%" valign="top">
+    <td width="52%" valign="top">
       <table>
         <tr>
-          <td width="50%" valign="top">
+          <td valign="top">
             <b>⚡ API Architecture</b><br />
             <sub>Resilient Node.js & TS microservices with strict Zod schema validation.</sub>
           </td>
-          <td width="50%" valign="top">
+          <td valign="top">
             <b>🗄️ Data & Caching</b><br />
             <sub>Relational modeling in PostgreSQL, document stores, and Redis caching.</sub>
           </td>
         </tr>
         <tr>
-          <td width="50%" valign="top">
+          <td valign="top">
             <b>🔐 Zero-Trust Auth</b><br />
             <sub>Hardened JWT rotation, OAuth 2.0 flows, and granular RBAC engines.</sub>
           </td>
-          <td width="50%" valign="top">
+          <td valign="top">
             <b>☁️ Cloud & Infra</b><br />
             <sub>Containerized Docker builds, Linux hardening, and AWS deployments.</sub>
           </td>

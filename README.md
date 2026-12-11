@@ -3,7 +3,7 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f242d,100:0d1117&height=210§ion=header&text=DIVYAM%20OSWAL&fontSize=46&fontColor=7aa2f7&fontAlignY=38&desc=BACKEND%20SYSTEMS%20%E2%80%A2%20CLOUD%20SECURITY%20%E2%80%A2%20FULL-STACK%20ENGINEERING&descSize=13&descAlignY=58&descColor=9ece6a&animation=fadeIn" alt="Divyam Oswal" />
 
   <a href="https://github.com/DivyamOswal">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=800&color=BB9AF7¢er=true&vCenter=true&width=750&lines=%5BSYS_INIT%5D+Architecting+low-latency+APIs+%26+distributed+data+layers;%5BSEC_MODE%5D+B.Tech+in+Cloud+Technology+%26+Information+Security;%5BDEPLOYED%5D+Node.js+%E2%80%A2+TypeScript+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis+%E2%80%A2+AWS" alt="Terminal Tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2500&pause=800&color=BB9AF7¢er=true&vCenter=true&width=720&lines=%3E+Architecting+low-latency+APIs+%26+distributed+data+layers;%3E+B.Tech+in+Cloud+Technology+%26+Information+Security;%3E+Node.js+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+AWS" alt="Terminal Tagline" />
   </a>
 
   <br />
@@ -29,7 +29,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=1600&pause=400&color=7DCFFF&background=161B22&vCenter=true&multiline=true&repeat=false&width=440&height=215&lines=%E2%95%AD%E2%94%80%E2%94%80+divyam%40cloud-node%3A~%24+cat+profile.json;%E2%94%9C%E2%94%80+role%3A+%22Backend+Developer+Intern%22;%E2%94%9C%E2%94%80+focus%3A+%22Distributed+APIs+%26+Zero-Trust%22;%E2%94%9C%E2%94%80+degree%3A+%22B.Tech+Cloud+%26+InfoSec%22;%E2%94%9C%E2%94%80+runtime%3A+%22Node.js+%7C+TypeScript+%7C+Python%22;%E2%95%B0%E2%94%80%E2%94%80+status%3A+%22ONLINE+%2F+READY_TO_SCALE%22" alt="System Spec" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=1600&pause=400&color=7DCFFF&background=161B22&vCenter=true&multiline=true&repeat=false&width=430&height=205&lines=%24+whoami+%3A+divyam-oswal;%24+role+++%3A+Backend+Developer+Intern;%24+degree+%3A+B.Tech+Cloud+%26+InfoSec;%24+stack++%3A+TS+%7C+Node+%7C+Postgres+%7C+Redis;%24+infra++%3A+AWS+%7C+Docker+%7C+Linux;%24+status+%3A+ONLINE+%2F+READY_TO_SCALE" alt="System Spec" />
     </td>
     <td width="50%" valign="top">
       <table>
@@ -166,7 +166,7 @@
 
 ### `04 // LIVE TELEMETRY & COMMIT STREAM`
 
-<!-- Animated Contribution Snake (Requires GitHub Action - setup instructions below) -->
+<!-- Animated Contribution Snake -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DivyamOswal/DivyamOswal/output/github-contribution-grid-snake-dark.svg" />
@@ -178,8 +178,8 @@
 <br />
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=DivyamOswal&show_icons=true&bg_color=161B22&title_color=7AA2F7&icon_color=BB9AF7&text_color=C0CAF5&border_color=30363D&border_radius=10" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DivyamOswal&layout=compact&bg_color=161B22&title_color=7AA2F7&text_color=C0CAF5&border_color=30363D&border_radius=10" alt="Top Languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DivyamOswal&theme=tokyonight" alt="GitHub Stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DivyamOswal&theme=tokyonight" alt="Top Languages" />
 
   <br />
 
@@ -187,7 +187,7 @@
 
   <br />
 
-  <img width="98.5%" src="https://github-readme-activity-graph.vercel.app/graph?username=DivyamOswal&bg_color=161B22&color=C0CAF5&line=7AA2F7&point=BB9AF7&area=true&area_color=7AA2F7&border_color=30363D&radius=10" alt="Activity Graph" />
+  <img width="98.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DivyamOswal&theme=tokyonight" alt="Activity Graph" />
 </div>
 
 <!-- Animated Waving Footer -->

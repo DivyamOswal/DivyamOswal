@@ -1,22 +1,29 @@
-<!-- Animated Waving Hero Banner -->
+<!-- Midnight Pixel-Art Hero Banner -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f242d,100:0d1117&height=210§ion=header&text=DIVYAM%20OSWAL&fontSize=46&fontColor=7aa2f7&fontAlignY=38&desc=BACKEND%20SYSTEMS%20%E2%80%A2%20CLOUD%20SECURITY%20%E2%80%A2%20FULL-STACK%20ENGINEERING&descSize=13&descAlignY=58&descColor=9ece6a&animation=fadeIn" alt="Divyam Oswal" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:0B132B&height=200§ion=header&text=DIVYAM%20OSWAL&fontSize=46&fontColor=FF2EF5&fontAlignY=38&desc=BACKEND%20SYSTEMS%20%E2%80%A2%20CLOUD%20SECURITY%20%E2%80%A2%20FULL-STACK%20ENGINEERING&descSize=13&descAlignY=58&descColor=5BC0EB&animation=fadeIn" alt="Divyam Oswal" />
 
-[![Terminal Tagline](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=800&color=BB9AF7¢er=true&vCenter=true&width=720&v=2&lines=Architecting+low-latency+APIs+%26+distributed+data+layers;B.Tech+in+Cloud+Technology+%26+Information+Security;Node.js+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+AWS)](https://github.com/DivyamOswal)
+  <!-- Custom Pixel-Art Workspace Banner (Upload image_e91c96.png to assets/dev-workspace.png in your repo) -->
+  <img width="100%" src="./assets/dev-workspace.png" alt="Midnight Retro Dev Desk" />
+
+  <br /><br />
+
+  <a href="https://github.com/DivyamOswal">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=800&color=FF2EF5¢er=true&vCenter=true&width=720&v=2&lines=Architecting+low-latency+APIs+%26+distributed+data+layers;B.Tech+in+Cloud+Technology+%26+Information+Security;Node.js+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+AWS" alt="Terminal Tagline" />
+  </a>
 
   <br />
 
   <p>
     <a href="https://linkedin.com/in/divyam-oswal-512651271">
-      <img src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LINKEDIN-0B132B?style=for-the-badge&logo=linkedin&logoColor=5BC0EB" alt="LinkedIn" />
     </a>
     <a href="mailto:divyamoswal.work@gmail.com">
-      <img src="https://img.shields.io/badge/EMAIL-161B22?style=for-the-badge&logo=gmail&logoColor=BB9AF7" alt="Email" />
+      <img src="https://img.shields.io/badge/EMAIL-0B132B?style=for-the-badge&logo=gmail&logoColor=FF2EF5" alt="Email" />
     </a>
     <a href="https://github.com/DivyamOswal">
-      <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=C0CAF5" alt="GitHub" />
+      <img src="https://img.shields.io/badge/GITHUB-0B132B?style=for-the-badge&logo=github&logoColor=F4A261" alt="GitHub" />
     </a>
-    <img src="https://komarev.com/ghpvc/?username=DivyamOswal&label=TELEMETRY+VIEWS&color=7AA2F7&labelColor=161B22&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=DivyamOswal&label=TELEMETRY+VIEWS&color=FF2EF5&labelColor=0B132B&style=for-the-badge" alt="Profile Views" />
   </p>
 </div>
 
@@ -27,7 +34,7 @@
 <table>
   <tr>
     <td width="48%" valign="top">
-      <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=1600&pause=400&color=7DCFFF&background=161B22&vCenter=true&multiline=true&repeat=false&width=430&height=205&v=2&lines=%24+whoami+%3A+divyam-oswal;%24+role+++%3A+Backend+Developer+Intern;%24+degree+%3A+B.Tech+Cloud+%26+InfoSec;%24+stack++%3A+TS+%7C+Node+%7C+Postgres+%7C+Redis;%24+infra++%3A+AWS+%7C+Docker+%7C+Linux;%24+status+%3A+ONLINE+%2F+READY_TO_SCALE" alt="System Spec" />
+      <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=1600&pause=400&color=5BC0EB&background=0B132B&vCenter=true&multiline=true&repeat=false&width=430&height=205&v=2&lines=%24+whoami+%3A+divyam-oswal;%24+role+++%3A+Backend+Developer+Intern;%24+degree+%3A+B.Tech+Cloud+%26+InfoSec;%24+stack++%3A+TS+%7C+Node+%7C+Postgres+%7C+Redis;%24+infra++%3A+AWS+%7C+Docker+%7C+Linux;%24+status+%3A+ONLINE+%2F+READY_TO_SCALE" alt="System Spec" />
     </td>
     <td width="52%" valign="top">
       <table>
@@ -78,7 +85,7 @@
       <br />
       <p><code>React</code> <code>Node.js</code> <code>WebRTC</code> <code>MongoDB</code></p>
       <a href="https://github.com/DivyamOswal/connect2cure">
-        <img src="https://img.shields.io/badge/INSPECT_REPO-161B22?style=for-the-badge&logo=github&logoColor=7AA2F7" alt="Connect2Cure" />
+        <img src="https://img.shields.io/badge/INSPECT_REPO-0B132B?style=for-the-badge&logo=github&logoColor=FF2EF5" alt="Connect2Cure" />
       </a>
     </td>
     <td width="33.3%" valign="top">
@@ -97,7 +104,7 @@
       <br />
       <p><code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code></p>
       <a href="https://github.com/DivyamOswal/worksphere">
-        <img src="https://img.shields.io/badge/INSPECT_REPO-161B22?style=for-the-badge&logo=github&logoColor=BB9AF7" alt="WorkSphere" />
+        <img src="https://img.shields.io/badge/INSPECT_REPO-0B132B?style=for-the-badge&logo=github&logoColor=5BC0EB" alt="WorkSphere" />
       </a>
     </td>
     <td width="33.3%" valign="top">
@@ -117,7 +124,7 @@
       <p><code>React</code> <code>JavaScript</code> <code>CSS3</code></p>
       <br />
       <a href="https://github.com/DivyamOswal/easewithstay">
-        <img src="https://img.shields.io/badge/INSPECT_REPO-161B22?style=for-the-badge&logo=github&logoColor=7DCFFF" alt="EaseWithStay" />
+        <img src="https://img.shields.io/badge/INSPECT_REPO-0B132B?style=for-the-badge&logo=github&logoColor=F4A261" alt="EaseWithStay" />
       </a>
     </td>
   </tr>
@@ -176,17 +183,17 @@
 <br />
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DivyamOswal&theme=tokyonight" alt="GitHub Stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DivyamOswal&theme=tokyonight" alt="Top Languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DivyamOswal&theme=radical" alt="GitHub Stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DivyamOswal&theme=radical" alt="Top Languages" />
 
   <br />
 
-  <img width="98.5%" src="https://streak-stats.demolab.com?user=DivyamOswal&background=161B22&border=30363D&stroke=30363D&ring=7AA2F7&fire=BB9AF7&currStreakNum=C0CAF5&sideNums=C0CAF5&currStreakLabel=7DCFFF&sideLabels=7AA2F7&dates=8B949E&border_radius=10" alt="GitHub Streak" />
+  <img width="98.5%" src="https://streak-stats.demolab.com?user=DivyamOswal&background=0B132B&border=1C2541&stroke=1C2541&ring=FF2EF5&fire=F4A261&currStreakNum=FFFFFF&sideNums=5BC0EB&currStreakLabel=FF2EF5&sideLabels=5BC0EB&dates=8D99AE&border_radius=10" alt="GitHub Streak" />
 
   <br />
 
-  <img width="98.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DivyamOswal&theme=tokyonight" alt="Activity Graph" />
+  <img width="98.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DivyamOswal&theme=radical" alt="Activity Graph" />
 </div>
 
-<!-- Animated Waving Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f242d,100:0d1117&height=110§ion=footer&animation=fadeIn" alt="" />
+<!-- Midnight Pixel-Art Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:0B132B&height=110§ion=footer&animation=fadeIn" alt="" />

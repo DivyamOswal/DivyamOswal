@@ -2,8 +2,8 @@
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:0B132B&height=200§ion=header&text=DIVYAM%20OSWAL&fontSize=46&fontColor=FF2EF5&fontAlignY=38&desc=BACKEND%20SYSTEMS%20%E2%80%A2%20CLOUD%20SECURITY%20%E2%80%A2%20FULL-STACK%20ENGINEERING&descSize=13&descAlignY=58&descColor=5BC0EB&animation=fadeIn" alt="Divyam Oswal" />
 
-  <!-- Custom Pixel-Art Workspace Banner (Upload image_e91c96.png to assets/dev-workspace.png in your repo) -->
-  <img width="100%" src="./assets/dev-workspace.png" alt="Midnight Retro Dev Desk" />
+  <!-- Custom Pixel-Art Workspace Banner -->
+  <img width="100%" src="./225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Midnight Retro Dev Desk" />
 
   <br /><br />
 

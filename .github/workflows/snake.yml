@@ -2,6 +2,7 @@ name: Generate Contribution Snake
 
 on:
   schedule:
+    # Runs every 12 hours (00:00 and 12:00 UTC)
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
@@ -14,6 +15,7 @@ jobs:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
+
     steps:
       - name: Generate GitHub Contributions Grid Snake SVG
         uses: Platane/snk/svg-only@v3
@@ -24,7 +26,7 @@ jobs:
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
       - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist

@@ -1,6 +1,6 @@
-<!-- Midnight Pixel-Art Hero Banner -->
+<!-- Midnight Pixel-Art Hero Banner v2 -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:0B132B&height=200§ion=header&text=DIVYAM%20OSWAL&fontSize=46&fontColor=FF2EF5&fontAlignY=38&desc=BACKEND%20SYSTEMS%20%E2%80%A2%20CLOUD%20SECURITY%20%E2%80%A2%20FULL-STACK%20ENGINEERING&descSize=13&descAlignY=58&descColor=5BC0EB&animation=fadeIn" alt="Divyam Oswal" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:0B132B&height=220&section=header&text=DIVYAM%20OSWAL&fontSize=48&fontColor=FF2EF5&fontAlignY=35&desc=BACKEND%20SYSTEMS%20%E2%80%A2%20CLOUD%20SECURITY%20%E2%80%A2%20FULL-STACK%20ENGINEERING&descSize=12&descAlignY=58&descColor=5BC0EB&animation=fadeIn" alt="Divyam Oswal" />
 
   <!-- Custom Pixel-Art Workspace Banner -->
   <img width="100%" src="./225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" alt="Midnight Retro Dev Desk" />
@@ -8,7 +8,7 @@
   <br /><br />
 
   <a href="https://github.com/DivyamOswal">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=800&color=FF2EF5¢er=true&vCenter=true&width=720&v=2&lines=Architecting+low-latency+APIs+%26+distributed+data+layers;B.Tech+in+Cloud+Technology+%26+Information+Security;Node.js+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+AWS" alt="Terminal Tagline" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2500&pause=800&color=FF2EF5&center=true&vCenter=true&width=760&lines=Architecting+low-latency+APIs+%26+distributed+data+layers;Building+secure%2C+observable+cloud-native+systems;B.Tech+Cloud+Technology+%26+Information+Security;Node.js+%7C+TypeScript+%7C+PostgreSQL+%7C+Redis+%7C+AWS" alt="Terminal Tagline" />
   </a>
 
   <br />
@@ -29,57 +29,69 @@
 
 ---
 
-### `01 // SYSTEM CONTROL PLANE`
+### `01 // SYSTEM PROFILE`
 
-<table>
-  <tr>
-    <td width="48%" valign="top">
-      <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=1600&pause=400&color=5BC0EB&background=0B132B&vCenter=true&multiline=true&repeat=false&width=430&height=205&v=2&lines=%24+whoami+%3A+divyam-oswal;%24+role+++%3A+Backend+Developer+Intern;%24+degree+%3A+B.Tech+Cloud+%26+InfoSec;%24+stack++%3A+TS+%7C+Node+%7C+Postgres+%7C+Redis;%24+infra++%3A+AWS+%7C+Docker+%7C+Linux;%24+status+%3A+ONLINE+%2F+READY_TO_SCALE" alt="System Spec" />
-    </td>
-    <td width="52%" valign="top">
-      <table>
-        <tr>
-          <td valign="top">
-            <b>⚡ API Architecture</b><br />
-            <sub>Resilient Node.js & TS microservices with strict Zod schema validation.</sub>
-          </td>
-          <td valign="top">
-            <b>🗄️ Data & Caching</b><br />
-            <sub>Relational modeling in PostgreSQL, document stores, and Redis caching.</sub>
-          </td>
-        </tr>
-        <tr>
-          <td valign="top">
-            <b>🔐 Zero-Trust Auth</b><br />
-            <sub>Hardened JWT rotation, OAuth 2.0 flows, and granular RBAC engines.</sub>
-          </td>
-          <td valign="top">
-            <b>☁️ Cloud & Infra</b><br />
-            <sub>Containerized Docker builds, Linux hardening, and AWS deployments.</sub>
-          </td>
-        </tr>
-      </table>
-    </td>
-  </tr>
-</table>
+```
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║  USER      : divyam-oswal                                                     ║
+║  ROLE      : Backend Developer Intern                                         ║
+║  DEGREE    : B.Tech in Cloud Technology & Information Security                ║
+║  LOCATION  : India (Remote-first)                                             ║
+║  FOCUS     : Low-latency APIs · Distributed systems · Cloud security          ║
+║  STACK     : TypeScript · Node.js · PostgreSQL · Redis · AWS · Docker         ║
+║  STATUS    : 🟢 ONLINE — open to backend / platform engineering roles          ║
+║  UPTIME    : Building in public since 2023                                    ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+```
+
+<details>
+<summary><b>⚡ What I optimize for</b></summary>
+<br />
+
+- **API throughput & resilience** — Zod-validated Node.js microservices with strict schema contracts.
+- **Data-layer correctness** — Relational modeling in PostgreSQL, Redis caching, and document stores where they fit.
+- **Zero-trust auth** — JWT rotation, OAuth 2.0 flows, and granular RBAC engines.
+- **Observability-first infra** — Containerized Docker builds, Linux hardening, and AWS deployments with actionable telemetry.
+
+</details>
 
 ---
 
-### `02 // PRODUCTION DEPLOYMENTS & BLUEPRINTS`
+### `02 // IMPACT METRICS`
+
+<div align="center">
+
+| **Core Stats** | **Language Breakdown** | **Trophies** |
+|---|---|---|
+| <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DivyamOswal&theme=radical" alt="GitHub Stats" /> | <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DivyamOswal&theme=radical" alt="Top Languages" /> | <img width="100%" src="https://github-profile-trophy.vercel.app/?username=DivyamOswal&theme=radical&no-frame=true&no-bg=true&margin-w=4&column=4" alt="Trophies" /> |
+
+</div>
+
+<br />
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DivyamOswal&theme=redical&hide_border=true&area=true&custom_title=Contribution%20Heatmap" alt="Activity Graph" />
+</div>
+
+---
+
+### `03 // CASE-STUDY PROJECTS`
 
 <table>
   <tr>
     <td width="33.3%" valign="top">
       <h3>🩺 Connect2Cure</h3>
       <p><b>Real-Time Telemedicine Engine</b></p>
-      <p>Peer-to-peer WebRTC consultation rooms paired with low-latency clinical scheduling workflows.</p>
+      <p><b>Problem:</b> Rural clinics lacked affordable, low-latency video consultation tooling.</p>
+      <p><b>Built:</b> Peer-to-peer WebRTC rooms with WebSocket signaling, ICE candidate exchange, and MongoDB-backed appointment locking.</p>
+      <p><b>Result:</b> Sub-200ms media latency with zero server-side media relay costs.</p>
       <details>
-        <summary><code>[+] View System Architecture</code></summary>
+        <summary><code>[+] Architecture details</code></summary>
         <br />
         <ul>
-          <li><b>Signaling:</b> WebSockets manage ICE candidate exchange & room state.</li>
-          <li><b>Media:</b> Direct P2P WebRTC streams minimize server bandwidth bottlenecks.</li>
-          <li><b>Persistence:</b> MongoDB stores clinical records & appointment locks.</li>
+          <li><b>Signaling:</b> WebSockets manage room state and candidate exchange.</li>
+          <li><b>Media:</b> Direct P2P WebRTC streams minimize bandwidth bottlenecks.</li>
+          <li><b>Persistence:</b> MongoDB stores clinical records and appointment locks.</li>
         </ul>
       </details>
       <br />
@@ -91,14 +103,16 @@
     <td width="33.3%" valign="top">
       <h3>🛡️ WorkSphere</h3>
       <p><b>Enterprise RBAC & Workforce OS</b></p>
-      <p>Multi-tenant access control engine, modular REST APIs, and compliance-grade audit trails.</p>
+      <p><b>Problem:</b> Multi-tenant orgs needed audit-grade access control without brittle custom middleware.</p>
+      <p><b>Built:</b> Permission-matrix middleware, immutable event logging, and modular Express controllers with centralized error handling.</p>
+      <p><b>Result:</b> Compliance-ready audit trails across organizational hierarchies.</p>
       <details>
-        <summary><code>[+] View System Architecture</code></summary>
+        <summary><code>[+] Architecture details</code></summary>
         <br />
         <ul>
-          <li><b>Security:</b> Middleware-enforced permission matrices across org hierarchies.</li>
-          <li><b>Auditability:</b> Immutable event logging for sensitive state mutations.</li>
-          <li><b>API Design:</b> Modular Express controllers with centralized error handling.</li>
+          <li><b>Security:</b> Middleware-enforced permission matrices.</li>
+          <li><b>Auditability:</b> Immutable event logs for sensitive state mutations.</li>
+          <li><b>API Design:</b> Modular Express controllers with Zod validation.</li>
         </ul>
       </details>
       <br />
@@ -110,19 +124,20 @@
     <td width="33.3%" valign="top">
       <h3>🏨 EaseWithStay</h3>
       <p><b>Hospitality Booking Platform</b></p>
-      <p>Deterministic multi-step reservation state machine with dynamic property filtering.</p>
+      <p><b>Problem:</b> Booking flows often break under concurrent availability checks and multi-step state transitions.</p>
+      <p><b>Built:</b> Deterministic reservation state machine with client-side multi-criteria filtering and zero-layout-shift UI.</p>
+      <p><b>Result:</b> Predictable booking transitions with responsive, component-driven React architecture.</p>
       <details>
-        <summary><code>[+] View System Architecture</code></summary>
+        <summary><code>[+] Architecture details</code></summary>
         <br />
         <ul>
           <li><b>State Engine:</b> Predictable booking transitions & availability checks.</li>
-          <li><b>Querying:</b> Client-side multi-criteria filtering with zero layout shift.</li>
-          <li><b>UI/UX:</b> Component-driven responsive architecture in React.</li>
+          <li><b>Querying:</b> Multi-criteria filtering with zero layout shift.</li>
+          <li><b>UI/UX:</b> Responsive component architecture in React.</li>
         </ul>
       </details>
       <br />
       <p><code>React</code> <code>JavaScript</code> <code>CSS3</code></p>
-      <br />
       <a href="https://github.com/DivyamOswal/easewithstay">
         <img src="https://img.shields.io/badge/INSPECT_REPO-0B132B?style=for-the-badge&logo=github&logoColor=F4A261" alt="EaseWithStay" />
       </a>
@@ -132,7 +147,7 @@
 
 ---
 
-### `03 // TECH ARSENAL MATRIX`
+### `04 // TECH ARSENAL`
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,nextjs,react,tailwind,nodejs,express,prisma,postgres,mongodb,redis,aws,docker,linux,vercel,git,github,postman,vscode&perline=10&theme=dark" alt="Tech Stack" />
@@ -144,32 +159,38 @@
   <tr>
     <th align="left" width="22%">Domain</th>
     <th align="left">Core Stack & Protocols</th>
+    <th align="left" width="20%">Depth</th>
   </tr>
   <tr>
     <td><b>Backend & Real-Time</b></td>
-    <td><code>Node.js</code> • <code>Express</code> • <code>Python</code> • <code>RESTful APIs</code> • <code>Socket.io</code> • <code>WebRTC</code></td>
+    <td><code>Node.js</code> • <code>Express</code> • <code>Python</code> • <code>REST</code> • <code>Socket.io</code> • <code>WebRTC</code></td>
+    <td><code>████████████████░░</code> 90%</td>
   </tr>
   <tr>
     <td><b>Data & Persistence</b></td>
     <td><code>PostgreSQL</code> • <code>MongoDB</code> • <code>Redis</code> • <code>Prisma ORM</code> • <code>Schema Design</code></td>
+    <td><code>███████████████░░░</code> 85%</td>
   </tr>
   <tr>
     <td><b>Security & Identity</b></td>
     <td><code>JWT</code> • <code>OAuth 2.0</code> • <code>RBAC</code> • <code>Bcrypt</code> • <code>Zod Validation</code></td>
+    <td><code>██████████████░░░░</code> 80%</td>
   </tr>
   <tr>
     <td><b>Cloud & Infrastructure</b></td>
-    <td><code>AWS</code> • <code>Docker</code> • <code>Linux</code> • <code>Vercel</code> • <code>Git / GitHub Actions</code></td>
+    <td><code>AWS</code> • <code>Docker</code> • <code>Linux</code> • <code>Vercel</code> • <code>GitHub Actions</code></td>
+    <td><code>█████████████░░░░░</code> 75%</td>
   </tr>
   <tr>
     <td><b>Frontend & Client</b></td>
-    <td><code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind CSS</code> • <code>HTML5 / CSS3</code></td>
+    <td><code>Next.js</code> • <code>React</code> • <code>TypeScript</code> • <code>Tailwind</code> • <code>HTML5/CSS3</code></td>
+    <td><code>████████████████░░</code> 90%</td>
   </tr>
 </table>
 
 ---
 
-### `04 // LIVE TELEMETRY & COMMIT STREAM`
+### `05 // LIVE TELEMETRY & COMMIT STREAM`
 
 <!-- Animated Contribution Snake -->
 <div align="center">
@@ -183,17 +204,33 @@
 <br />
 
 <div align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DivyamOswal&theme=radical" alt="GitHub Stats" />
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DivyamOswal&theme=radical" alt="Top Languages" />
-
-  <br />
-
-  <img width="98.5%" src="https://streak-stats.demolab.com?user=DivyamOswal&background=0B132B&border=1C2541&stroke=1C2541&ring=FF2EF5&fire=F4A261&currStreakNum=FFFFFF&sideNums=5BC0EB&currStreakLabel=FF2EF5&sideLabels=5BC0EB&dates=8D99AE&border_radius=10" alt="GitHub Streak" />
-
-  <br />
-
-  <img width="98.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DivyamOswal&theme=radical" alt="Activity Graph" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=DivyamOswal&theme=radical&utcOffset=5.5" alt="Productive Time" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=DivyamOswal&background=0B132B&border=1C2541&stroke=1C2541&ring=FF2EF5&fire=F4A261&currStreakNum=FFFFFF&sideNums=5BC0EB&currStreakLabel=FF2EF5&sideLabels=5BC0EB&dates=8D99AE&border_radius=10" alt="GitHub Streak" />
 </div>
 
+<br />
+
+<div align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DivyamOswal&theme=radical" alt="Activity Graph" />
+</div>
+
+---
+
+### `06 // NOW & NEXT`
+
+> **📡 Currently building** → A distributed rate-limiter with Redis + Lua scripting and per-tenant quotas.
+>
+> **📚 Currently learning** → eBPF for runtime security observability; re-reading *Designing Data-Intensive Applications*.
+>
+> **🤝 Open to** → Backend / platform engineering internships or junior roles where reliability and security matter.
+
+---
+
+### `07 // ASK ME ABOUT`
+
+`Distributed systems` · `API design` · `PostgreSQL schema modeling` · `Redis caching strategies` · `Zero-trust auth` · `WebRTC signaling` · `Docker & Linux hardening`
+
+---
+
 <!-- Midnight Pixel-Art Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:0B132B&height=110§ion=footer&animation=fadeIn" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C2541,100:0B132B&height=110&section=footer&animation=fadeIn" alt="" />
